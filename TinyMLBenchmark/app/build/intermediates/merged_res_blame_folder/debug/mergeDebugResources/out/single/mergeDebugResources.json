@@ -1,5 +1,9 @@
 [
     {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.tinymlbenchmark.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.tinymlbenchmark.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
         "merged": "com.example.tinymlbenchmark.app-debug-32:/layout_activity_main.xml.flat",
         "source": "com.example.tinymlbenchmark.app-main-34:/layout/activity_main.xml"
     }
